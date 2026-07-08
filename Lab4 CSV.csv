@@ -1,0 +1,15 @@
+﻿RID,Age,Income,Student,Credit Rating,Class buys Computer
+1,youth,High,No,Fair,No
+2,youth,High,No,Excellent,No
+3,middle,High,No,Fair,Yes
+4,senior,Medium,No,Fair,Yes
+5,senior,Low,Yes,Fair,Yes
+6,senior,Low,Yes,Excellent,No
+7,middle,Low,Yes,Excellent,Yes
+8,youth,Medium,No,Fair,No
+9,youth,Low,Yes,Fair,Yes
+10,senior,Medium,Yes,Fair,Yes
+11,youth,Medium,Yes,Excellent,Yes
+12,middle,Medium,No,Excellent,Yes
+13,middle,High,Yes,Fair,Yes
+14,senior,Medium,No,Excellent,No
